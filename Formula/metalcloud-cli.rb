@@ -5,20 +5,20 @@
 class MetalcloudCli < Formula
   desc "Metalcloud's CLI"
   homepage "https://metalsoft.io/"
-  version "7.5.3"
+  version "8.0.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v7.5.3/metalcloud-cli_7.5.3_Darwin_x86_64.tar.gz"
-      sha256 "37129a01d37750d235a69d2875618fb1ad649b5f138c6ca1b90b752b5e1c6804"
+      url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v8.0.0/metalcloud-cli_8.0.0_Darwin_x86_64.tar.gz"
+      sha256 "c9142796bd44763b01577655acfda7656f2b90521b94ef50589d3b09f973c0dc"
 
       def install
         bin.install "metalcloud-cli"
       end
     end
     on_arm do
-      url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v7.5.3/metalcloud-cli_7.5.3_Darwin_arm64.tar.gz"
-      sha256 "0ef783cd616ce27644c8d2586410e1bb5176fc2ffe5bb968d07f1bad857dbe33"
+      url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v8.0.0/metalcloud-cli_8.0.0_Darwin_arm64.tar.gz"
+      sha256 "1f20dcd036ea0ae27bcd7a02e364d91d2eb8b1f144cdf4243f40d0a403f0e2a4"
 
       def install
         bin.install "metalcloud-cli"
@@ -29,8 +29,8 @@ class MetalcloudCli < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v7.5.3/metalcloud-cli_7.5.3_Linux_x86_64.tar.gz"
-        sha256 "88629e26838de7471ddf87583f86754e6232a4eced291dc6851c17bd8eb6862f"
+        url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v8.0.0/metalcloud-cli_8.0.0_Linux_x86_64.tar.gz"
+        sha256 "11237c3d1bf2e11329aa767a7adfa0bf8fd2d63a6d170559d6cf0dc84d202d4c"
 
         def install
           bin.install "metalcloud-cli"
@@ -39,8 +39,8 @@ class MetalcloudCli < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v7.5.3/metalcloud-cli_7.5.3_Linux_arm64.tar.gz"
-        sha256 "a094b0d069fb8a26fc13047889d07075968be3112b48089ee074bfda1a33f06c"
+        url "https://github.com/metalsoft-io/metalcloud-cli/releases/download/v8.0.0/metalcloud-cli_8.0.0_Linux_arm64.tar.gz"
+        sha256 "a34976bebe3f13b93f3fbefd910d84b4bebdeab56f59541d7764e3c8e5e79d3c"
 
         def install
           bin.install "metalcloud-cli"
